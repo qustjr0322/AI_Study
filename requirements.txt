@@ -20,6 +20,7 @@ langchain-google-genai
 pyautogui
 pyperclip
 pypdf
+customtkinter
 
 텍스트 파일 만든 후
 pip install -r requirements.txt
