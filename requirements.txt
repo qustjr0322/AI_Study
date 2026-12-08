@@ -1,0 +1,20 @@
+pdf2image
+pillow
+opencv-python
+openpyxl
+pandas
+streamlit
+selenium
+python-dotenv
+requests
+defusedxml
+pydantic
+langchain
+langchain-openai
+langchain-core
+langchain-community
+langchain-chroma
+langchain-text-splitters
+
+텍스트 파일 만든 후
+pip install -r requirements.txt
