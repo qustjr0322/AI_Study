@@ -17,6 +17,9 @@ langchain-chroma
 langchain-text-splitters
 google-genai
 langchain-google-genai
+pyautogui
+pyperclip
+pypdf
 
 텍스트 파일 만든 후
 pip install -r requirements.txt
