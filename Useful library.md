@@ -35,4 +35,5 @@ pip install pdf2image                  PDF 페이지를 이미지로 변환
 pip install pillow                     파이썬 기본 이미지 처리 및 변환 (PIL)
 pip install opencv-python              컴퓨터 비전 라이브러리로, 이미지/영상 처리, 전처리, 자르기, 필터링 등 수행
 pip install openpyxl
+pip install customtkinter
 
