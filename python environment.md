@@ -9,4 +9,4 @@
 필수 설치
 1. pip install openai
 2. pip install python-dotenv
-3. 
+
